@@ -1,0 +1,52 @@
+Projects
+Smart Campus Placement Platform (Final Year Project) - GITHUB
+Developed an AI-powered full-stack platform using React.js, Node.js, Express.js, and MongoDB.
+Implemented resume parsing using NLP techniques.
+Designed Professional Ranking Score (PRS) system for candidate evaluation.
+Built recruiter dashboard for job posting and candidate ranking.
+College Website – UCEP (Live Project) - https://www.ucep.edu.in/
+Designed and deployed official college website using PHP, HTML, CSS, Bootstrap, and MySQL.
+Implemented dynamic content management and database integration.
+Managed hosting and live deployment.
+Aspironet Institution Website (Live Project) - https://aspironet.in/
+Developed and deployed responsive institutional website.
+Integrated backend functionality and database-driven modules.
+Heart Disease Prediction System
+Built a machine learning classification model using Scikit-learn and Keras.
+Performed data preprocessing using Pandas and NumPy.
+Applied LIME for explainable AI predictions.
+Bank Loan ID Generator (Automation Project)
+Automated form filling and Excel updates using UiPath and OCR.
+Reduced manual data processing effort.
+IoT Smart Greenhouse
+Developed temperature and humidity monitoring system using Raspberry Pi Pico and DHT11 sensor.
+Automated environmental control using relay modules.
+B.E. Computer Science and Engineering
+University College of Engineering Panruti (Anna University)
+Expected Graduation: 2026 | CGP A: 7.9 / 10
+HSC – 70% (2022)
+SSLC – 75% (2020)
+Technical SkillsJOEL M
+Career Objective
+Aspiring Computer Science Engineer with hands-on experience in full-stack development, AI/ML, and automation. 
+Seeking an entry-level opportunity to apply technical skills and contribute to innovative software solutions.
+Education
+Programming Languages: Python, Basic Java
+Frontend: HTML, CSS, JavaScript, React.js
+Backend: Node.js, Express.js, PHP
+Database: MySQL, MongoDB
+AI/ML: Scikit-learn, TensorFlow, Keras, NLP with spacy, LIME
+Automation & RPA: UiPath, Selenium, OCR
+IoT & Embedded Systems: Raspberry Pi Pico, CircuitPython, DHT11
+Tools & Platforms: Git, REST APIs, JWT, AWS Basics
+Internships & Certifications
+CodeBind Technologies – 1-month internship in web development   (HTML, CSS, PHP , MySQL) - LINK
+Google-cloud-data-analytics-certificate - LINK
+Google Cloud Engineering Certificate - LINK
+Python -  LINK  , Chatgpt for everyone -  LINK  , Naan mudhalvan TRAINING CERTIFICATE - LINK
+UI-P ath(RP A) - LINK  ,  Data Engineering and Bigdata - LINK  , POWER BI WORKSHOP -   LINK
+DIGIT AL PRODUCTIVITY  AND AI FLUENCY(Microsoft) - LINK  , Six Simga assesment   - LINK
+Employability Skills Development Training Programme - TITAN LEAP , Naandi Foundation - LINK
+TCS iON National Qualifier Test (NQT) – IT (Sep 2025) - LINK
+ TCS iON National Qualifier Test (NQT) – Psychometric (Sep 2025) - LINKCertifications & AssessmentsPhone: +919489865632 | Email: kmjoel2004@gmail.com | LinkedIn: linkedin.com/in/joel-m-a5b3142a2  
+Location: Cuddalore, Tamilnadu | Language: Tamil,English  | Github: github.com/kmjoel2004
